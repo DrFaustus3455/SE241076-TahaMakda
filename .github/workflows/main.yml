@@ -1,7 +1,7 @@
 name: CI/CD and Push Docker Image
 on:
   push:
-    branches: [master]
+    branches: [main]
 
 jobs:
   build:

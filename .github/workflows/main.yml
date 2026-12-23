@@ -6,6 +6,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment: Docker_Login
 
     steps:
       - name: Checkout code
